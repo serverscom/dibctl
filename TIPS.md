@@ -15,7 +15,7 @@ test.yaml/upload.yaml settings.
 Instance spawns but become ERROR
 ================================
 
-This is your Openstack issue. Check logs. Often this is 'No valid hosts found'.
+This is your OpenStack issue. Check logs. Often this is 'No valid hosts found'.
 Check if you are using proper flavor, availability\_zone (if you use them).
 
 One of possible mistakes: specified 'net-id' network is full and there are no
@@ -34,7 +34,7 @@ Instance become active but there is no connection
 4. Repeat test with --keep-failed-instance
 
 It will fail again, but now you can log into instance via console and see why
-it didn't recieve IP (or have trouble with SSH).
+it didn't receive IP (or have trouble with SSH).
 
 (!) Do not forget to remove devuser element and rebuild image after you done, otherwise
 your clients/users would be really upset to find unknown user with password and sudo
